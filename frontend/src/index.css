@@ -1,0 +1,116 @@
+/* 
+  =============================================================================
+  CITY CONNECT - OFFICIAL GOVERNMENT PORTAL THEME
+  Theme: "Trustworthy Civic" (Institutional Blue, Clear Contrast, Grid Order)
+  =============================================================================
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* INSTITUTIONAL PALETTE */
+  --color-brand-blue: #0284c7;
+  /* Primary Official Blue */
+  --color-brand-dark: #075985;
+  /* Deep Institutional Blue */
+  --color-brand-light: #f0f9ff;
+  /* Very Light Background */
+
+  --color-slate-500: #64748b;
+  --color-slate-900: #0f172a;
+  --color-white: #ffffff;
+
+  /* SEMANTIC MAPPING */
+  --color-primary: var(--color-brand-blue);
+  --color-primary-hover: var(--color-brand-dark);
+  --color-surface: var(--color-white);
+  --color-surface-subtle: #f8fafc;
+  --border-subtle: #e2e8f0;
+
+  /* TEXT */
+  --text-main: var(--color-slate-900);
+  --text-muted: var(--color-slate-500);
+
+  /* TYPEFACES */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* SHADOWS */
+  --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-surface-subtle);
+  color: var(--text-main);
+  line-height: 1.6;
+}
+
+/* OFFSET FOR FIXED NAVBAR */
+.main-content {
+  padding-top: 100px;
+  min-height: 80vh;
+}
+
+/* TYPOGRAPHY */
+.ls-1 {
+  letter-spacing: 0.025em;
+}
+
+.ls-2 {
+  letter-spacing: 0.1em;
+}
+
+/* REUSABLE UTILITIES */
+.shadow-inner {
+  box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+}
+
+.bg-light {
+  background-color: #f8fafc !important;
+}
+
+/* TABLE CUSTOMIZATION */
+.table thead th {
+  background-color: #f8fafc;
+  color: #64748b;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f0f9ff;
+}
+
+/* BUTTONS */
+.btn-primary {
+  background-color: var(--color-brand-blue);
+  border-color: var(--color-brand-blue);
+  font-weight: 600;
+  padding: 0.6rem 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-brand-dark);
+  border-color: var(--color-brand-dark);
+  transform: translateY(-1px);
+}
+
+/* CUSTOM BREADCRUMB */
+.breadcrumb-item+.breadcrumb-item::before {
+  content: "→";
+  color: #94a3b8;
+}
+
+/* ANNOUNCEMENT CARD SPECIFIC */
+.card-hover:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md) !important;
+  transition: all 0.3s ease;
+}
